@@ -2,4 +2,4 @@
 
 Writes one museum wall card to `/output/entry.txt`.
 
-Run: `node main.py`
+Run: `node main.ts`
