@@ -5,3 +5,4 @@ const text = 'This device, recovered from a domestic shrine, is a single-use aco
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', text + '\n');
+# rev 3
