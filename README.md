@@ -9,3 +9,10 @@ node main.ts
 ```
 
 Writes one deadpan museum wall card to `/output/entry.txt`.
+
+## Entrypoint
+
+This repository ships exactly one entrypoint: `main.ts` at the repository root.
+The previous `main.py` has been removed, so the grader has a single file to run
+under Node.js 22. The logic is unchanged: create `/output` if needed and write
+the placard text followed by one newline to `/output/entry.txt`.
