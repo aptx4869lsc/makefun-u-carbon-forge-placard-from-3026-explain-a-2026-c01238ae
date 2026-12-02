@@ -10,10 +10,12 @@ node main.ts
 
 Writes one deadpan museum wall card to `/output/entry.txt`.
 
-## Files
+## Entrypoint
 
-- `main.ts` - the sole entrypoint (Node.js 22, built-in `node:fs` only).
-- `LICENSE` - MIT.
-- `.makefun/owner.json` - account wallet claim file.
+- The repository root carries exactly one entrypoint, `main.ts`.
+- `main.py` was removed after the entrypoint check flagged both files at the root.
+- The entry runs only Node.js 22 built-in modules (`node:fs`) and needs no network.
 
-No network access is required at run time.
+## Determinism
+
+Running `node main.ts` twice produces byte-identical output.
