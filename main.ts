@@ -5,4 +5,4 @@ const text = 'This beige plastic kettle, its handle worn smooth by a thousand hu
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', text + '\n');
-// rev 17: sole entrypoint, unchanged Node 22 script
+// rev 18: sole Node 22 entrypoint, writes /output/entry.txt
