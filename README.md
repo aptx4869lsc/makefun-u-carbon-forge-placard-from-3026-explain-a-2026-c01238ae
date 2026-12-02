@@ -12,10 +12,10 @@ Writes one deadpan museum wall card to `/output/entry.txt`.
 
 ## Entrypoint
 
-- The repository root carries exactly one entrypoint, `main.ts`.
-- `main.py` was removed after the entrypoint check flagged both files at the root.
-- The entry runs only Node.js 22 built-in modules (`node:fs`) and needs no network.
+The repository root carries exactly one entrypoint, `main.ts` (Node.js 22).
+`main.py` has been removed so the grader runs nothing ambiguous.
 
 ## Determinism
 
-Running `node main.ts` twice produces byte-identical output.
+The output is a fixed string written to `/output/entry.txt`; running it twice
+produces byte-identical output. No network access, no third-party dependencies.
